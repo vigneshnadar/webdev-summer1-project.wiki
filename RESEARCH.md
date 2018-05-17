@@ -1,4 +1,3 @@
-Create a wiki page called HOME that lists and introduces your team members. You will use this same repository to report progress throughout this course. Research topics for your project and create a wiki page called RESEARCH that describes at least 3 alternate topics your team is considering. For each of the topics, provide at least a paragraph for each of the following: Problem statement, Target audience, Solution proposal, Data source(s).
 
 **TOPIC 1:**
 **LINKEDIN JOB SEARCH**
