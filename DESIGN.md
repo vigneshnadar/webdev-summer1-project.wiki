@@ -32,15 +32,25 @@ Explanation is provided below for the requirements
 Cardinality
 At least one class(es) modeling user(s) : Reader, Author, AdminUser
 Class(es) modeling additional user roles, if applicable based on team size and graduate level
+
 At least two class(es) modeling domain object(s). Actual number based on team size : Content, ContentStore
+
 At least one one to many relation: one AdminUser manages many readers
-At least one many to many relation: author can many books. books can have many authors 
+
+At least one many to many relation: author can many books. books can have many authors
+ 
 At least one aggregation : Content is an aggregation of reviews. If content is deleted then corresponding reviews are deleted
+
 At least one composition : ContentStore is a composition of content. if content is deleted content is still alive
+
 At least one generalization: Book and Blog are generalized as Content. Reader, Author and AdminUser are generalized as User
+
 At least one relation between users: Readers follows other Readers. AdminUser manages readers and authors. Readers follow author
+
 At least one relation between domain objects: ContentStore stores content
+
 At least one relation between users and domain objects: Reader reviews content
+
 At least one enumeration: contenttype: fiction, non fiction, autobiography
 
 
